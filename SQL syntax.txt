@@ -1,0 +1,47 @@
+1. ADD new column
+ALTER TABLE table_name ADD COLUMN column_name datatype;
+
+
+2. UPDATE column
+UPDATE table_name SET column_name = value WHERE condition;
+
+
+3. ALTER (MODIFY)
+ALTER TABLE table_name MODIFY COLUMN column_name new_datatype;
+
+
+4. DELETE Row
+DELETE FROM table_name WHERE condition;
+
+
+5. DROP COLUMN 
+ALTER TABLE table_name DROP COLUMN column_name;
+
+6.To change column name
+Alter table table_name rename column name to new_column_name;
+
+7.To do mathematical calculation
+ select sum() from table_name;
+
+8.inner join
+  select columns from table1 inner join table2 on table1.commoncolumn=table2.commoncolumn;
+
+9.left join
+    select columns from table1 left join table2 on table1.commoncolumn=table2.commoncolumn;
+
+10.Right join
+  select columns from table1 Right join table2 on table1.commoncolumn=table2.commoncolumn;
+
+11.full join (union)
+  select columns from table1 left join table2 on table1.commoncolumn=table2.commoncolumn 
+  union
+  select columns from table1 Right join table2 on table1.commoncolumn=table2.commoncolumn;
+
+12.Cross join
+  select columns from table1 cross join table2;
+
+
+
+
+  
+
